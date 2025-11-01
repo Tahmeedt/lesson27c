@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <button onclick="ascending()">ascending</button>
+    <button onclick="descending()">descending</button>
+
+    <h1 id="result"></h1>
+
+    <script>
+        var marks = [Math.floor(Math.random() * 100), Math.floor(Math.random() * 100), Math.floor(Math.random() * 100), Math.floor(Math.random() * 100), Math.floor(Math.random() * 100)]
+        function ascending() {
+            marks.sort(function (a, b) {
+                return a - b
+            })
+            document.getElementById("result").innerHTML = marks
+        }
+
+        function descending() {
+            marks.sort(function (a, b) {
+                return b - a
+            })
+            document.getElementById("result").innerHTML = marks
+        }
+    </script>
+
+</body>
+
+</html>
